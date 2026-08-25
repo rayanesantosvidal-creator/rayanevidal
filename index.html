@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em Busca da Cidade Perdida</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <!-- PASSO INICIAL -->
+        <div class="passo ativo" id="passo-0">
+            <p>Um dia desses, dentro de um livro da biblioteca da escola, eu descobri uma carta antiga sobre uma cidade perdida, escondida por riquezas e belezas naturais. Nessa carta, a autora deixa algumas pistas para encontrar essa cidade e eu decidi segui-las!</p>
+            <button class="btn-proximo" data-proximo="1">Rio de Janeiro</button>
+            <button class="btn-proximo" data-proximo="2">Pernambuco</button>
+        </div>
+
+        <!-- PASSO 1: RIO DE JANEIRO -->
+        <div class="passo" id="passo-1">
+            <p>Você começa sua jornada no Rio de Janeiro, subindo o Pico da Tijuca ao amanhecer para encontrar a primeira pista.</p>
+            <button class="btn-proximo" data-proximo="3">Procurar a pista no topo do pico</button>
+            <button class="btn-proximo" data-proximo="4">Desistir e voltar para casa</button>
+        </div>
+
+        <!-- PASSO 2: PERNAMBUCO -->
+        <div class="passo" id="passo-2">
+            <p>Em Pernambuco, você visita as praias históricas de Olinda. Na carta, dizia que a pista está escondida em uma das igrejas antigas.</p>
+            <button class="btn-proximo" data-proximo="5">Investigar a Igreja de São Francisco</button>
+            <button class="btn-proximo" data-proximo="6">Explorar as cavernas da região</button>
+        </div>
+
+        <!-- PASSO 3: TOPO DO PICO -->
+        <div class="passo" id="passo-3">
+            <p>No topo do Pico da Tijuca, você encontra uma inscrição antiga gravada em uma rocha apontando para a Floresta Amazônica!</p>
+            <button class="btn-proximo" data-proximo="7">Seguir para a Amazônia</button>
+        </div>
+
+        <!-- PASSO 4: DESISTIR (FINAL RUIM) -->
+        <div class="passo" id="passo-4">
+            <p>Você decidiu que o risco era muito grande, voltou para casa e sempre se perguntou o que teria encontrado...</p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar a Aventura</button>
+        </div>
+
+        <!-- PASSO 5: IGREJA EM PERNAMBUCO -->
+        <div class="passo" id="passo-5">
+            <p>Na igreja, atrás de um altar, você descobre um mapa amarelado indicando uma entrada secreta na Amazônia.</p>
+            <button class="btn-proximo" data-proximo="7">Viajar para a Amazônia</button>
+        </div>
+
+        <!-- PASSO 6: CAVERNAS (FINAL RUIM) -->
+        <div class="passo" id="passo-6">
+            <p>As cavernas eram escuras e sem saída. Você se perdeu temporariamente e teve que retornar sem pistas.</p>
+            <button class="btn-proximo" data-proximo="0">Recomeçar a Aventura</button>
+        </div>
+
+        <!-- PASSO 7: AMAZÔNIA (FINAL BOM) -->
+        <div class="passo" id="passo-7">
+            <p><strong>Parabéns!</strong> Seguindo o mapa até as profundezas da Floresta Amazônica, você finalmente encontra os portões dourados da Cidade Perdida!</p>
+            <button class="btn-proximo" data-proximo="0">Jogar Novamente</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
